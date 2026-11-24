@@ -1,6 +1,6 @@
 cask "zigzag" do
-  version "0.9.3"
-  sha256 "f0eed0b2bf99ad2b27b001a60ab8e0b4863b6f692a6557886beff9578bcc284b"
+  version "0.9.4"
+  sha256 "1c8bb2e0c388a2dc063abc1bbb4a106532a0d42df22fb8f30f293b96ccd82a36"
 
   url "https://github.com/ZigaoWang/zigzag/releases/download/v#{version}/Zigzag-#{version}.dmg"
   name "Zigzag"
